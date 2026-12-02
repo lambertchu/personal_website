@@ -21,12 +21,12 @@ Yes, you can fork this repo. Please give proper credit to Brittany Chiang for he
    npm install -g gatsby-cli
    ```
 
-2. Install and use Node v16 using [NVM](https://github.com/nvm-sh/nvm)
+2. Install and use the Node version in `.nvmrc` using [NVM](https://github.com/nvm-sh/nvm)
 
    ```sh
-   nvm install 16
+   nvm install
 
-   nvm use 16
+   nvm use
    ```
 
 3. Install dependencies
@@ -55,11 +55,9 @@ Yes, you can fork this repo. Please give proper credit to Brittany Chiang for he
    npm run serve
    ```
 
-3. Publish to AWS S3 bucket
+3. Deploy by merging a PR into `master`
 
-   ```sh
-   aws s3 sync public/ s3://lambert-personal-website --delete
-   ```
+   The [Deploy workflow](.github/workflows/deploy.yml) builds the site, uploads it to S3 and clears the CloudFront cache. To redeploy `master`, open **Actions → Deploy → Run workflow**. If a deploy fails partway, run it again.
 
 ## 🎨 Color Reference
 

@@ -21,7 +21,7 @@
     "clean": "gatsby clean",
     "prepare": "husky install",
     "lint-staged": "lint-staged",
-    "deploy": "gatsby-plugin-s3 deploy --yes && aws cloudfront create-invalidation --distribution-id {DISTRIBUTION_ID} --paths \"/*\""
+    "deploy": ": \"${CLOUDFRONT_DISTRIBUTION_ID:?Set CLOUDFRONT_DISTRIBUTION_ID first}\" && gatsby-plugin-s3 deploy --yes && aws cloudfront create-invalidation --distribution-id \"$CLOUDFRONT_DISTRIBUTION_ID\" --paths \"/*\""
   },
   "lint-staged": {
     "*.{js,css,json,md}": [
