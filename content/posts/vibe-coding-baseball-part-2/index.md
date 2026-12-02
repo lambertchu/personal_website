@@ -1,6 +1,6 @@
 ---
 title: 'Vibe coding baseball, part 2: Hydra leads the way in 2026'
-description: In April, my couch-built model challenged the pros. Then the 2026 season graded it.
+description: Looking back at Hydra's projections for the 2026 season.
 date: 2026-11-28 12:00:00
 draft: false
 slug: /blog/vibe-coding-baseball-part-2
@@ -90,7 +90,7 @@ That was part of a bigger pattern. When a hitter's OPS stayed within .060 of 202
 
 Interestingly, Hydra stood out from the other models because it was the toughest on last year's best hitters. Take Ronald Acuña Jr. He put up a .935 OPS in 2025, and even though the public consensus expected him to cool off to .897, Hydra had him all the way down at .834. Before the season, I probably would have taken the over on this. But Acuña finished the season at .796.
 
-Was Acuña a lucky guess? I went back to see how often Hydra made that kind of call. Of the 198 hitters I graded, Hydra projected 35 players to lose at least 60 points of OPS from 2025. The consensus projected that kind of drop for 21 players. Hydra got 24 of its calls right (69%), and the consensus got 15 (71%). Hydra wasn't more accurate per call. It just took more swings, so it caught more of the big drops.
+Was Acuña a lucky guess? I went back to see how often Hydra made that kind of call. Of the 198 hitters I graded, Hydra projected 35 players to lose at least 60 points of OPS from 2025. The consensus projected that kind of drop for 21 players. Hydra got 24 of its calls right (69%), and the consensus got 15 (71%). This is about the same rate of success, but Hydra was willing to take more of these big swings.
 
 People often dismiss projections that have star players having lackluster numbers. However, baseball is a very difficult sport to be consistently good at. For the 50 graded hitters with the best OPS in 2025, Hydra projected an average drop of 62 points, the biggest of any system. The actual drop was 83. And 2026 was certainly a good year to be a pessimist; all nine systems overestimated both slugging and home runs on average for these 198 hitters.
 
